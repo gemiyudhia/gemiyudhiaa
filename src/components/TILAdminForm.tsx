@@ -140,8 +140,7 @@ const TilAdminForm = ({ tags }: { tags: string[] }) => {
 
       {status.kind === 'success' && (
         <p role="status" className="text-sm text-moss">
-          Tersimpan. Vercel akan deploy ulang sekitar 1 menit, lalu catatan
-          muncul di /til.
+          Tersimpan
         </p>
       )}
       {status.kind === 'error' && (
