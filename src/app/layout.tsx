@@ -1,51 +1,51 @@
-import type React from "react";
-import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
-import "./globals.css";
-import ClientTransition from "@/components/ClientTransition";
+import type React from 'react';
+import type { Metadata } from 'next';
+import { Inter, JetBrains_Mono } from 'next/font/google';
+import './globals.css';
+import ClientTransition from '@/components/ClientTransition';
 
 const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
+  subsets: ['latin'],
+  variable: '--font-inter',
+  display: 'swap',
 });
 
 const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
-  display: "swap",
+  subsets: ['latin'],
+  variable: '--font-jetbrains-mono',
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
-  title: "Gemi Yudhia",
-  description:
-    "Portfolio Gemi Yudhia.",
+  title: 'Gemi Yudhia',
+  description: 'Portfolio Gemi Yudhia.',
   keywords: [
-    "portfolio",
-    "frontend developer",
-    "react",
-    "next.js",
-    "javascript",
-    "typescript",
-    "fullstack"
+    'portfolio',
+    'frontend developer',
+    'react',
+    'next.js',
+    'javascript',
+    'typescript',
+    'fullstack',
+    'react native',
   ],
-  authors: [{ name: "Gemi Yudhia" }],
-  creator: "Gemi Yudhia",
+  authors: [{ name: 'Gemi Yudhia' }],
+  creator: 'Gemi Yudhia',
   openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: "https://gemiyudhiaa.vercel.app",
-    title: "Gemi Yudhia — Frontend Developer",
+    type: 'website',
+    locale: 'id_ID',
+    url: 'https://gemiyudhiaa.vercel.app',
+    title: 'Gemi Yudhia — Frontend Developer',
     description:
-      "Portfolio Gemi Yudhia, frontend developer yang fokus di Next.js, TypeScript, dan UI/UX.",
-    siteName: "Gemi Yudhia",
+      'Portfolio Gemi Yudhia, software developer dari Aceh yang fokus di Next.js, TypeScript, dan React Native.',
+    siteName: 'Gemi Yudhia',
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Gemi Yudhia — Frontend Developer",
+    card: 'summary_large_image',
+    title: 'Gemi Yudhia — Software Developer',
     description:
-      "Portfolio Gemi Yudhia, frontend developer yang fokus di Next.js, TypeScript, dan UI/UX.",
-    creator: "@gemiyudhia",
+      'Portfolio Gemi Yudhia, software developer dari Aceh yang fokus di Next.js, TypeScript, dan React Native.',
+    creator: '@gemiyudhia',
   },
   robots: {
     index: true,
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
     },
   },
 };

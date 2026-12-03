@@ -6,9 +6,13 @@ export interface Achievement {
 
 export const achievementsData: Achievement[] = [
   {
-    title: "Fullstack Web Developer",
-    issuer: "Coding Camp powered by DBS Foundation",
-    year: "2025",
+    title: 'S1 Teknik Informatika',
+    issuer: 'Universitas Teuku Umar',
+    year: 'Fresh Graduate 2026',
   },
-  
+  {
+    title: 'Fullstack Web Developer',
+    issuer: 'Coding Camp powered by DBS Foundation',
+    year: '2025',
+  },
 ];
