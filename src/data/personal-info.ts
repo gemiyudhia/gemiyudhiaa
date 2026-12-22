@@ -22,7 +22,7 @@ export const personalInfo: PersonalInfo = {
   linkedin: 'https://linkedin.com/in/gemiyudhia',
   github: 'https://github.com/gemiyudhia',
   instagram: 'https://instagram.com/yuudhia',
-  profileImage: '/images/gemi.png',
+  profileImage: '/images/gemi_new.png',
 };
 
 export const focusAreas: string[] = [

@@ -10,17 +10,18 @@ const AboutMePage = () => {
         <div className="max-w-xl">
           <div className="grid grid-cols-1 sm:grid-cols-[88px_1fr] gap-5 items-start">
             <Image
-              src="/images/gemi.jpeg"
+              src="/images/gemi_new.png"
               alt="Foto Gemi Yudhia"
-              width={100}
-              height={100}
-              className="size-[180px] object-cover border border-hairline"
+              width={300}
+              height={300}
+              className="float-left mr-5 mb-3 size-32 sm:size-48 aspect-square object-cover object-top border border-hairline"
             />
             <p className="text-base sm:text-lg text-ink/90 leading-relaxed">
               Aku tertarik pada software development karena suka melihat ide
               berubah jadi aplikasi yang benar-benar dipakai. Sekarang aku
               banyak mengeksplorasi fullstack: Next.js, NestJS, database, dan
-              autentikasi dan juga aku sedang mempelajari membuat aplikasi mobile dengan react native expo.
+              autentikasi dan juga aku sedang mempelajari membuat aplikasi
+              mobile dengan react native expo.
             </p>
           </div>
 
