@@ -13,16 +13,16 @@ export interface PersonalInfo {
 
 export const personalInfo: PersonalInfo = {
   name: 'Gemi Yudhia',
-  title: 'Software Developer',
+  title: 'Frontend Developer',
   description:
-    'Software Developer dari Aceh dan lulusan Teknologi Informasi Universitas Teuku Umar. Memiliki ketertarikan dalam pengembangan aplikasi web dan juga aplikasi mobile. Juga tertarik pada pengembangan backend, integrasi REST API, serta pengelolaan basis data untuk membangun aplikasi yang fungsional dan terstruktur.',
+    'Frontend developer dari Aceh, lulusan Teknologi Informasi Universitas Teuku Umar. Membangun aplikasi web dengan Next.js dan TypeScript, serta API dengan NestJS.',
   status: 'Open to work · Software Developer',
   cvUrl: '/cv/CV_Gemi_Yudhia.pdf',
   email: 'gemiyudhiaa@gmail.com',
   linkedin: 'https://linkedin.com/in/gemiyudhia',
   github: 'https://github.com/gemiyudhia',
   instagram: 'https://instagram.com/yuudhia',
-  profileImage: '/images/gemi_new.png',
+  profileImage: '/images/gemi.png',
 };
 
 export const focusAreas: string[] = [

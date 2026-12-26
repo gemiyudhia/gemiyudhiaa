@@ -25,7 +25,7 @@ export default function HomePage() {
             href={`mailto:${personalInfo.email}`}
             className="text-moss link-underline pb-0.5"
           >
-            Email saya →
+            Kirim email →
           </a>
           <a
             href={personalInfo.cvUrl}

@@ -8,24 +8,25 @@ const AboutMePage = () => {
       <section className="w-full max-w-2xl mx-auto px-6 py-16 sm:py-24">
         <h1 className="sr-only">About</h1>
         <div className="max-w-xl">
-          <div className="grid grid-cols-1 sm:grid-cols-[88px_1fr] gap-5 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-[144px_1fr] gap-5 items-start">
             <Image
-              src="/images/gemi_new.png"
+              src="/images/gemi.png"
               alt="Foto Gemi Yudhia"
-              width={300}
-              height={300}
-              className="float-left mr-5 mb-3 size-32 sm:size-48 aspect-square object-cover object-top border border-hairline"
+              width={1024}
+              height={1536}
+              sizes="(min-width: 640px) 144px, 128px"
+              className="w-32 sm:w-36 h-auto border border-hairline"
             />
             <p className="text-base sm:text-lg text-ink/90 leading-relaxed">
               Aku tertarik pada software development karena suka melihat ide
               berubah jadi aplikasi yang benar-benar dipakai. Sekarang aku
               banyak mengeksplorasi fullstack: Next.js, NestJS, database, dan
-              autentikasi dan juga aku sedang mempelajari membuat aplikasi
-              mobile dengan react native expo.
+              autentikasi. Aku juga sedang belajar membuat aplikasi mobile
+              dengan React Native dan Expo.
             </p>
           </div>
 
-          <div className=" space-y-4 text-base sm:text-lg text-ink/90 leading-relaxed">
+          <div className="mt-4 space-y-4 text-base sm:text-lg text-ink/90 leading-relaxed">
             <p>
               Aku belajar dengan membangun project kecil, mencoba teknologi
               baru, memperbaiki bug. Buatku, memahami alasan di balik keputusan

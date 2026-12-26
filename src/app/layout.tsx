@@ -37,14 +37,14 @@ export const metadata: Metadata = {
     url: 'https://gemiyudhiaa.vercel.app',
     title: 'Gemi Yudhia — Frontend Developer',
     description:
-      'Portfolio Gemi Yudhia, software developer dari Aceh yang fokus di Next.js, TypeScript, dan React Native.',
+      'Portfolio Gemi Yudhia, frontend developer dari Aceh yang fokus di Next.js, TypeScript, dan React Native.',
     siteName: 'Gemi Yudhia',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gemi Yudhia — Software Developer',
+    title: 'Gemi Yudhia — Frontend Developer',
     description:
-      'Portfolio Gemi Yudhia, software developer dari Aceh yang fokus di Next.js, TypeScript, dan React Native.',
+      'Portfolio Gemi Yudhia, frontend developer dari Aceh yang fokus di Next.js, TypeScript, dan React Native.',
     creator: '@gemiyudhia',
   },
   robots: {

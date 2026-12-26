@@ -6,7 +6,7 @@ export interface Achievement {
 
 export const achievementsData: Achievement[] = [
   {
-    title: 'S1 Teknik Informatika',
+    title: 'S1 Teknologi Informasi',
     issuer: 'Universitas Teuku Umar',
     year: 'Fresh Graduate 2026',
   },
